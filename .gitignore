@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules
+
+# AWS CDK Blocks
+.cdk-blocks-sandbox
+cdk.out/
+.hosting
+cdk-blocks/blocks.spec.json
+.cdk-blocks/local/
+.bb-data/
+
+# Secrets and key material — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials
+.aws/
+!.env.example
+!credentials/
